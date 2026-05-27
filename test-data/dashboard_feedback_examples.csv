@@ -1,0 +1,13 @@
+id,created_at,text,channel,language,expected_sentiment,expected_confidence_range,topic
+1,2026-01-14T09:12:00Z,"Le service client a resolu mon probleme en moins de 10 minutes, bravo.",email,fr,positive,0.70-0.95,customer_support
+2,2026-01-14T10:04:00Z,"The new update is smooth and much faster than before.",app_store,en,positive,0.65-0.90,product_update
+3,2026-01-14T10:41:00Z,"Le tableau de bord est correct mais manque quelques filtres utiles.",web,fr,neutral,0.45-0.70,dashboard_features
+4,2026-01-14T11:06:00Z,"I waited 40 minutes and nobody answered my ticket.",email,en,negative,0.70-0.95,customer_support
+5,2026-01-14T11:37:00Z,"Le packaging est joli mais la qualite percue reste moyenne.",survey,fr,neutral,0.45-0.70,product_quality
+6,2026-01-14T12:09:00Z,"Application inutilisable apres la mise a jour, elle crash en boucle.",app_store,fr,negative,0.80-0.98,stability
+7,2026-01-14T12:53:00Z,"Great UX, clear navigation, and I found everything quickly.",web,en,positive,0.70-0.95,ux
+8,2026-01-14T13:25:00Z,"Le delai de livraison est acceptable, rien a signaler.",survey,fr,neutral,0.40-0.65,delivery
+9,2026-01-14T14:02:00Z,"I love the new recommendations, they are actually relevant now.",app_store,en,positive,0.70-0.95,recommendation_engine
+10,2026-01-14T14:44:00Z,"Trop de bugs, trop lent, je vais changer de solution.",web,fr,negative,0.80-0.98,performance
+11,2026-01-14T15:18:00Z,"The onboarding steps are clear but a bit too long.",survey,en,neutral,0.45-0.70,onboarding
+12,2026-01-14T16:05:00Z,"Merci pour la correction rapide, experience nettement meilleure.",email,fr,positive,0.70-0.95,incident_resolution
